@@ -1,0 +1,74 @@
+# Library Plus: a random game picker and backlog tracker inside Steam
+
+Too many Steam games and no idea what to play? Library Plus adds a **Pick for me** button to your Steam library, plus
+simple statuses for your backlog: Playing, Next Up, Maybe, Finished and Dropped.
+
+It is a plugin for [Millennium](https://steambrew.app), a free, unofficial add-on loader for the Steam desktop app. It
+runs inside Steam, so there is no second app to open and no extra account.
+
+## What it does
+
+- **Picks a game for you.** Click the 🎲 next to the library search box and choose a mood:
+  - *Finish something*: games you started, closest to 100% achievements first
+  - *Something new*: games you never played, best reviewed first
+  - *Quick session*: games tagged Short, Casual, Arcade, Roguelike, Puzzle or Relaxing
+  - *Surprise me*: random
+- **Helps you sort your backlog.** The **Sort my library** tab shows one game without a status at a time. Press `1` Want to
+  play, `2` Maybe, `3` Not for me or `4` Skip.
+- **Shows the status in your library.** Covers get a coloured label, and each game page gets a status menu next to **Play**.
+
+Games marked Playing, Next Up or Maybe are suggested first. Finished and Dropped games are never suggested. By default it
+only suggests installed games; tick a box to include the rest.
+
+## Where your statuses are stored
+
+Each status is a normal Steam collection (Steam's own folders for games), named `Playing`, `Next Up`, `Maybe`, `Finished`
+or `Dropped`. They stay in your library if you remove the plugin.
+
+**Before you install:** if you already have collections with those names, Library Plus uses them. Setting a status moves the
+game out of the other four.
+
+## Requirements
+
+- The Steam desktop app on Windows
+- [Millennium](https://docs.steambrew.app/users/getting-started/installation) 3.4 or newer
+- [Bun](https://bun.com), a free tool that builds the plugin from this code
+
+## Install
+
+There is no ready-made download yet, so you build it once:
+
+1. Install Millennium and start Steam.
+2. Install Bun. In a terminal: `winget install Oven-sh.Bun`, then open a new terminal.
+3. Download this repository (green **Code** button > **Download ZIP**) and unzip it.
+4. Open a terminal in the unzipped folder and run `bun install`, then `bun run build`. This puts the plugin in your Steam
+   folder.
+5. In Steam, open the **Steam** menu > **Millennium** > **Plugins**, turn on **Library Plus** and restart Steam.
+
+Open your library: the 🎲 is next to the search box.
+
+**To remove it,** turn it off in the same place and delete `com.manuel.steamlibraryplus.star` from `millennium\plugins` in
+your Steam folder.
+
+## What has been tested
+
+- Used on one Windows 11 PC. Most features were checked in Steam on Millennium 3.4.1. The current version builds and
+  reloads on Millennium 3.7.0, but its features have not all been re-checked there.
+- Not tested: Linux, the Steam Beta client and Big Picture mode.
+- A Steam update can break it until Millennium or this plugin is updated.
+
+## Good to know
+
+- *Finish something* is slow the first time, because Steam is asked about each game you have played (roughly 0.3 seconds
+  each). Results are kept for a week.
+- It does not show how many hours a game has left.
+- To hide the status collections from the sidebar: **Steam** menu > **Millennium Library Manager** > **Library Plus**.
+- It sends no data anywhere. The only thing it loads from the internet is game artwork, from Steam's own servers.
+
+## For developers
+
+See [DEVELOPMENT.md](DEVELOPMENT.md).
+
+## License
+
+[MIT](LICENSE). Unofficial project, not connected to Valve, Steam or Millennium.
