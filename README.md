@@ -37,20 +37,21 @@ game out of the other four.
 
 - The Steam desktop app on Windows
 - [Millennium](https://docs.steambrew.app/users/getting-started/installation) 3.4 or newer
-- [Bun](https://bun.com), a free tool that builds the plugin from this code
 
 ## Install
 
-There is no ready-made download yet, so you build it once:
-
 1. Install Millennium and start Steam.
-2. Install Bun. In a terminal: `winget install Oven-sh.Bun`, then open a new terminal.
-3. Download this repository (green **Code** button > **Download ZIP**) and unzip it.
-4. Open a terminal in the unzipped folder and run `bun install`, then `bun run build`. This puts the plugin in your Steam
-   folder.
-5. In Steam, open the **Steam** menu > **Millennium** > **Plugins**, turn on **Library Plus** and restart Steam.
+2. Download
+   [com.manuel.steamlibraryplus.star](https://github.com/ManuelRiosRomero/steam-library-plus/releases/latest/download/com.manuel.steamlibraryplus.star).
+   It is the whole plugin in one file.
+3. Move that file into `millennium\plugins` inside your Steam folder, usually
+   `C:\Program Files (x86)\Steam\millennium\plugins`.
+4. Restart Steam: **Steam** menu > **Exit**, then open it again.
+5. Open the **Steam** menu > **Millennium** > **Plugins**, turn on **Library Plus** and restart Steam once more.
 
 Open your library: the 🎲 is next to the search box.
+
+**To update,** replace the file with the new one and restart Steam.
 
 **To remove it,** turn it off in the same place and delete `com.manuel.steamlibraryplus.star` from `millennium\plugins` in
 your Steam folder.
@@ -72,7 +73,7 @@ your Steam folder.
 
 ## For developers
 
-See [DEVELOPMENT.md](DEVELOPMENT.md).
+To build the plugin from this code yourself, see [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## License
 

@@ -2,6 +2,8 @@
 
 ## Build and check
 
+You need [Bun](https://bun.com), a JavaScript runtime and package manager (`winget install Oven-sh.Bun`), and Millennium.
+
 ```
 bun install
 bun tools/selfcheck.ts   # checks the ranking rules without Steam
@@ -10,6 +12,8 @@ bun run dev              # same, on every file change
 ```
 
 Changing `title`, `icon` or `content` in `definePlugin` needs a full Steam restart.
+
+To make the release file: `./node_modules/.bin/starlight pack --release --of <existing folder>`.
 
 ## Files
 
