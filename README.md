@@ -6,6 +6,8 @@ simple statuses for your backlog: Playing, Next Up, Maybe, Finished and Dropped.
 It is a plugin for [Millennium](https://steambrew.app), a free, unofficial add-on loader for the Steam desktop app. It
 runs inside Steam, so there is no second app to open and no extra account.
 
+![Library Plus window in Steam suggesting a random game, with mood buttons, playtime, review score and Play, Next, Next Up, Finished and Not for me buttons](docs/pick-for-me.jpg)
+
 ## What it does
 
 - **Picks a game for you.** Click the 🎲 next to the library search box and choose a mood:
