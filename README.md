@@ -17,6 +17,9 @@ runs inside Steam, so there is no second app to open and no extra account.
   - *Surprise me*: random
 - **Helps you sort your backlog.** The **Sort my library** tab shows one game without a status at a time. Press `1` Want to
   play, `2` Maybe, `3` Not for me or `4` Skip.
+
+  ![Sort my library tab showing one Steam game with the buttons Want to play, Maybe, Not for me and Skip](docs/sort-my-library.jpg)
+
 - **Shows the status in your library.** Covers get a coloured label, and each game page gets a status menu next to **Play**.
 
 Games marked Playing, Next Up or Maybe are suggested first. Finished and Dropped games are never suggested. By default it
